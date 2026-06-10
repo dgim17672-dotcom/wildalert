@@ -1,0 +1,15 @@
+{
+  "name": "WildAlert",
+  "short_name": "WildAlert",
+  "description": "Report and track wild animal sightings near you.",
+  "start_url": "/wildalert/",
+  "display": "standalone",
+  "background_color": "#0d1f0f",
+  "theme_color": "#e63946",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["maps", "travel", "utilities"],
+  "lang": "en"
+}
